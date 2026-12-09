@@ -1,0 +1,325 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+    margin: 0;
+}
+
+.banner {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    padding: 10px 50px;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+}
+
+.romaliya {
+    display: flex;
+    align-items: center;
+}
+
+.romaliya p {
+    margin: 20px;
+    font-family: 'Bebas Neue';
+    font-size: 30px;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    font-size: 12px;
+    font-family: 'Work Sans';
+    align-items: center;
+}
+
+.hamburgers {
+    display: none;
+}
+
+.contant {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    width: 100%;
+    height: 800px;
+}
+
+.font {
+    flex: 0.8;
+    background-color: #050505;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 56px;
+}
+
+.font-inner {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.font1 {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+    letter-spacing: 2.5px;
+    color: #d0d0d0;
+    text-transform: uppercase;
+    margin: 0 0 18px 0;
+}
+
+.font h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 95px;
+    line-height: 1.02;
+    letter-spacing: 2px;
+    color: #ffffff;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin: 0 0 28px 0;
+}
+
+.font2 {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #e2e2e2;
+    margin: 0;
+}
+
+.contant-media {
+    flex: 1.2;
+}
+
+.contant-img {
+    width: 100%;
+    height: 100%;
+    background-image: url('../image/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.simple {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.text {
+    font-family: 'Lora';
+    font-size: 20px;
+}
+
+.text h1 {
+    font-size: 45px;
+}
+
+.text h3 {
+    font-family: 'Bebas Neue';
+    font-size: 70px;
+    margin-bottom: 0;
+    margin-top: 50px;
+}
+
+.text p {
+    max-width: 70%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.popular {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 25px;
+    gap: 30px;
+    margin: 50px;
+}
+
+.food {
+    flex: 1;
+    padding: 10px 0px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.special {
+    flex: 2;
+}
+
+.dessert .img {
+    background-image: url(../image/desssert.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 100%;
+}
+
+.seasonal .img {
+    background-image: url(../image/seasonal.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 100%;
+}
+
+.special .img {
+    background-image: url(../image/chef\ specials.png);
+    background-size: cover;
+    background-position: center;
+    height: 850px;
+    width: 100%;
+}
+
+.view {
+    background-color: white;
+    padding: 10px 30px;
+    font-family: 'Work Sans';
+    font-size: 15px;
+}
+
+.atmosphere {
+    background-color: white;
+    background-image: url('../image/background\(2\).png');
+    background-size: cover;
+    background-position: center;
+    min-height: 800px;
+    padding-top: 120px;
+    padding-left: 150px;
+}
+
+.atmosphere h1 {
+    font-family: 'Bebas Neue';
+    font-size: 70px;
+}
+
+.atmosphere p {
+    font-family: 'Lora';
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 600px;
+}
+
+.mobile-img {
+    display: none;
+}
+
+.footer {
+    position: relative;
+    width: 100%;
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('../image/background\(1\).png');
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    flex-direction: column;
+}
+
+.footer_content {
+    max-width: 650px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+.footer_content h1 {
+    margin-left: 25px;
+    font-family: 'Bebas Neue';
+    font-size: 40px;
+}
+
+.brand_slogan {
+    font-family: 'Lora';
+    font-size: 18px;
+    line-height: 1.5;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-align: center;
+}
+
+.social_icon {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+@media (max-width: 1024px) {
+    .banner {
+        position: relative;
+        background-color: black;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hamburgers {
+        display: block;
+    }
+
+    .contant {
+        flex-direction: column-reverse;
+        height: 1000px
+    }
+
+    .font {
+        padding-top: 20px;
+    }
+
+    .popular {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food .special {
+        flex: none;
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 640px) {
+    .atmosphere {
+        background-image: none;
+        background-color: black;
+        min-height: auto;
+        padding: 0 0 60px 0;
+        text-align: center;
+    }
+
+    .atmosphere h1 {
+        font-size: 45px;
+    }
+
+    .atmosphere p {
+        padding-right: 0;
+    }
+
+    .mobile-img {
+        display: block;
+        width: 100%;
+        height: 500px;
+        margin-bottom: 30px;
+    }
+
+    .mobile-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
